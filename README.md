@@ -32,7 +32,7 @@ Uses [Open Cloud](https://create.roblox.com/docs/cloud) to update the asset on R
 
 ## Open Cloud API Key
 
-An [Open Cloud API key](https://create.roblox.com/docs/cloud/auth/api-keys) with `asset:read` and `asset:write` scopes is required to use this GitHub Action in order to update assets.
+An [Open Cloud API key](https://create.roblox.com/docs/cloud/auth/api-keys) with `asset:read` and `asset:write` scopes is required to use this GitHub Action to update assets.
 
 To create and configure an API key with the required permissions:
 
